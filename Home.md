@@ -2,3 +2,12 @@ Some thoughts on C++ [[programming workflows|Workflow]] and their associated ref
 
 Some thoughs on individual refactorings:
 - [[Rename|Refactoring: Rename]]
+
+A list of existing refactorings specific to C/C++:
+- [Sort Members by Visibility](https://legalizeadulthood.wordpress.com/2013/08/01/refactoring-sort-members-by-visibility/)
+- [Split Module](https://legalizeadulthood.wordpress.com/2009/07/22/refactoring-split-module/)
+- [Extract Type Invariant Base From Template Class](https://eugenedruy.wordpress.com/2009/07/19/refactoring-template-bloat/)
+- [Reverse Boolean](https://legalizeadulthood.wordpress.com/2009/07/14/refactoring-reverse-boolean/)
+- [Guard Macro Body](https://legalizeadulthood.wordpress.com/2007/12/20/refactoring-guard-macro-body/)
+- [Replace Integer with Boolean](https://legalizeadulthood.wordpress.com/2007/05/18/refactoring-replace-integer-with-boolean/)
+- [Convert C to C++](https://legalizeadulthood.wordpress.com/2007/05/18/refactoring-convert-c-to-c/)
