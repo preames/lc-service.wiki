@@ -1,6 +1,6 @@
 Some thoughts on C++ [[programming workflows|Workflow]] and their associated refactorings.
 
-Some thoughs on individual refactorings:
+Some thoughts on individual refactorings:
 - [[Rename|Refactoring: Rename]]
 
 A list of existing refactorings specific to C/C++:
