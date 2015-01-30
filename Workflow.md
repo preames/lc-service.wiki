@@ -29,6 +29,7 @@ When modernizing code, I want to replace C style code habits with C++ habits.  S
 - [replace integral type with `bool`](https://legalizeadulthood.wordpress.com/2007/05/18/refactoring-replace-integer-with-boolean/)
 - [replace `NULL`/`0` with `nullptr`](http://clang.llvm.org/extra/UseNullptrTransform.html)
 - [replace iterative `for` with range `for`](http://clang.llvm.org/extra/LoopConvertTransform.html)
+- [add `override`](http://clang.llvm.org/extra/AddOverrideTransform.html)
 - inline struct/union `typedef`:
   - `typedef struct tagXXX { } XXX;` becomes `struct XXX { };`
   - `struct tagXXX { }; typedef struct tagXXX XXX;` becomes `struct XXX { };`
