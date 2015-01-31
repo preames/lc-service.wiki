@@ -13,3 +13,5 @@ A list of existing refactorings specific to C/C++:
 - [Convert C to C++](https://legalizeadulthood.wordpress.com/2007/05/18/refactoring-convert-c-to-c/)
 
 The [Kythe](https://github.com/google/kythe) system is intended as a general infrastructure for tools that work with source code.  There might be stuff in there that is useful to lc-service.  [LLVM Dev Meeting talk](http://llvm.org/devmtg/2014-10/#talk21)
+
+The [Frappe](http://llvm.org/devmtg/2014-10/#talk23) system for visualizing large code bases may have some relevant ideas as well.
