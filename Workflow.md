@@ -5,5 +5,5 @@ Here are some thoughts on workflow for C++ programming on an existing code base.
 # [[Remove Clutter|Workflow: Remove Clutter]]
 # [[Lift|Workflow: Lift]]
 # [[Modify|Workflow: Modify]]
-# [[Integration Testing|Workflow: Integration Test]]
-# [[Monitoring|Workflow: Monitor]]
+# [[Integration Test|Workflow: Integration Test]]
+# [[Monitor|Workflow: Monitor]]
