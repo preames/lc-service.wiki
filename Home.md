@@ -15,3 +15,8 @@ A list of existing refactorings specific to C/C++:
 The [Kythe](https://github.com/google/kythe) system is intended as a general infrastructure for tools that work with source code.  There might be stuff in there that is useful to lc-service.  [LLVM Dev Meeting talk](http://llvm.org/devmtg/2014-10/#talk21)
 
 The [Frappe](http://llvm.org/devmtg/2014-10/#talk23) system for visualizing large code bases may have some relevant ideas as well.
+
+For presenting diffs, we may want to leverage an existing code review tool:
+- [Review Board](https://www.reviewboard.org/)
+- [gerrit](https://code.google.com/p/gerrit/)
+- [Phabricator](http://phabricator.org/)
