@@ -30,7 +30,7 @@ For presenting diffs, we may want to leverage an existing code review tool:
 - [gerrit](https://code.google.com/p/gerrit/)
 - [Phabricator](http://phabricator.org/)
 
-Review Board has a nice [REST api[(https://www.reviewboard.org/docs/manual/dev/webapi/) that is easily incorporated into a service.
+Review Board has a nice [REST api](https://www.reviewboard.org/docs/manual/dev/webapi/) that is easily incorporated into a service.
 
 Gerrit has a more simplistic [REST api](https://gerrit-review.googlesource.com/Documentation/rest-api.html) than Review Board.
 
