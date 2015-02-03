@@ -22,3 +22,5 @@ For presenting diffs, we may want to leverage an existing code review tool:
 - [Phabricator](http://phabricator.org/)
 
 [oclint](http://oclint.org/) is a new C++ linting tool based on clang libtooling.  We should look into that.
+
+[Modernize your C++ code](http://www.jarchitect.com/Blog/?p=1566)
