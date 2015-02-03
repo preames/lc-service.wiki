@@ -1,4 +1,8 @@
+## Workflow
+
 Some thoughts on C++ [[programming workflows|Workflow]] and their associated refactorings.
+
+## Refactorings
 
 Some thoughts on individual refactorings:
 - [[Rename|Refactoring: Rename]]; see [clang-rename](https://github.com/llvm-mirror/clang-tools-extra/tree/master/clang-rename) in clang-tools-extra trunk, this may be coming sooner than we thought :smiley_cat:
@@ -13,14 +17,26 @@ A list of existing refactorings specific to C/C++:
 - [Convert C to C++](https://legalizeadulthood.wordpress.com/2007/05/18/refactoring-convert-c-to-c/)
 - [[Inline Functor as Lambda|Refactoring: Inline Functor as Lambda]]
 
+## Navigation Aids
+
 The [Kythe](https://github.com/google/kythe) system is intended as a general infrastructure for tools that work with source code.  There might be stuff in there that is useful to lc-service.  [LLVM Dev Meeting talk](http://llvm.org/devmtg/2014-10/#talk21)
 
 The [Frappe](http://llvm.org/devmtg/2014-10/#talk23) system for visualizing large code bases may have some relevant ideas as well.
+
+## Working with Diffs
 
 For presenting diffs, we may want to leverage an existing code review tool:
 - [Review Board](https://www.reviewboard.org/)
 - [gerrit](https://code.google.com/p/gerrit/)
 - [Phabricator](http://phabricator.org/)
+
+Review Board has a nice [REST api[(https://www.reviewboard.org/docs/manual/dev/webapi/) that is easily incorporated into a service.
+
+Gerrit has a more simplistic [REST api](https://gerrit-review.googlesource.com/Documentation/rest-api.html) than Review Board.
+
+Phabricator has a [REST api](https://secure.phabricator.com/book/phabdev/article/conduit/), but they explicitly warn that it is experimental and you should set your expectations low.
+
+## Related Links
 
 [oclint](http://oclint.org/) is a new C++ linting tool based on clang libtooling.  We should look into that.
 
