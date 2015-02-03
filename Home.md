@@ -1,7 +1,7 @@
 Some thoughts on C++ [[programming workflows|Workflow]] and their associated refactorings.
 
 Some thoughts on individual refactorings:
-- [[Rename|Refactoring: Rename]]
+- [[Rename|Refactoring: Rename]] ([clang-rename](https://github.com/llvm-mirror/clang-tools-extra/tree/master/clang-rename) in clang-tools-extra trunk)
 
 A list of existing refactorings specific to C/C++:
 - [Sort Members by Visibility](https://legalizeadulthood.wordpress.com/2013/08/01/refactoring-sort-members-by-visibility/)
