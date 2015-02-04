@@ -25,3 +25,4 @@ When modernizing code, I want to replace C style code habits with C++ habits.  S
   - `strfry(s)` becomes ?
   - `c_function(s)` becomes `c_function(s.c_str())`
 - replace hand-written containers with standard library containers
+- prefer constructor initialization of members over assignment in constructor body
