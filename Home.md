@@ -41,3 +41,5 @@ Phabricator has a [REST api](https://secure.phabricator.com/book/phabdev/article
 [oclint](http://oclint.org/) is a new C++ linting tool based on clang libtooling.  We should look into that.
 
 [Modernize your C++ code](http://www.jarchitect.com/Blog/?p=1566)
+
+[Refactoring Catalog](http://refactoring.com/catalog/)
