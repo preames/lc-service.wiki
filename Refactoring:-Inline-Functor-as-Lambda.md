@@ -1,4 +1,4 @@
-With lambdas in C++11, one thing you might want to do on an older code base is to replace stateless functor classes with a lambda.
+With lambdas in C++11, one thing you might want to do on an older code base is to replace stateless functor classes with a lambda.  This is a special case of Inline Method, where the method is the constructor of the functor.
 
 Replace this:
 
