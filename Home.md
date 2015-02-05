@@ -43,3 +43,7 @@ Phabricator has a [REST api](https://secure.phabricator.com/book/phabdev/article
 [Modernize your C++ code](http://www.jarchitect.com/Blog/?p=1566)
 
 [Refactoring Catalog](http://refactoring.com/catalog/)
+
+[CERT C++ Coding Standard](https://www.securecoding.cert.org/confluence/pages/viewpage.action?pageId=637) outlines many things that could be checked for statically and fixed automatically.
+
+[PRQA C++](http://www.programmingresearch.com/products/qacpp/) is a commercial static analysis tool that identifies many of the issues int he CERT coding standard for C++.
