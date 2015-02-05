@@ -15,3 +15,5 @@ When I come into a piece of code, I sometimes want to normalize that code first.
 - [sort members by visibility](https://legalizeadulthood.wordpress.com/2013/08/01/refactoring-sort-members-by-visibility/)
 - [guard macro body](https://legalizeadulthood.wordpress.com/2007/12/20/refactoring-guard-macro-body/)
 - [convert C to C++](https://legalizeadulthood.wordpress.com/2007/05/18/refactoring-convert-c-to-c/)
+- remove redundant includes; i.e. same header included twice in a translation unit
+- remove redundant forward declarations; i.e. same entity forward declared twice in a header or translation unit
