@@ -47,3 +47,5 @@ Phabricator has a [REST api](https://secure.phabricator.com/book/phabdev/article
 [CERT C++ Coding Standard](https://www.securecoding.cert.org/confluence/pages/viewpage.action?pageId=637) outlines many things that could be checked for statically and fixed automatically.
 
 [PRQA C++](http://www.programmingresearch.com/products/qacpp/) is a commercial static analysis tool that identifies many of the issues int he CERT coding standard for C++.
+
+[Build EAR](https://github.com/rizsotto/Bear), a tool for constructions a `compile_commands.json` from a non-CMake build on Unix.
