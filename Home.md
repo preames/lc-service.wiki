@@ -51,3 +51,5 @@ Phabricator has a [REST api](https://secure.phabricator.com/book/phabdev/article
 [Build EAR](https://github.com/rizsotto/Bear), a tool for constructing a `compile_commands.json` from a non-CMake build on Unix.
 
 [Copy/paste detection with clang](http://llvm.org/devmtg/2015-02/slides/sargsyan-code-clone.pdf)
+
+[Task Queueing in Django with ZeroMQ](http://glitterbug.in/blog/task-queuing-in-django-with-zeromq-5/show/) describes how to integrate into a distributed system with Django.
