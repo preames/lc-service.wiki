@@ -6,9 +6,14 @@ When modernizing code, I want to replace C style code habits with C++ habits.  S
 - [replace `NULL`/`0` with `nullptr`](http://clang.llvm.org/extra/UseNullptrTransform.html)
 - [replace iterative `for` with range `for`](http://clang.llvm.org/extra/LoopConvertTransform.html)
 - [add `override`](http://clang.llvm.org/extra/AddOverrideTransform.html)
+- migrate from namespace `std::tr1` to namespace `std`
+- migrate from `boost::shared_ptr` to `std::shared_ptr`
+- migrate from `boost::unique_ptr` to `std::unique_ptr`
+- migrate from `boost::weak_ptr` to `std::weak_ptr`
 - inline struct/union `typedef`:
   - `typedef struct tagXXX { } XXX;` becomes `struct XXX { };`
   - `struct tagXXX { }; typedef struct tagXXX XXX;` becomes `struct XXX { };`
+- replace `typedef` with [type alias](http://en.cppreference.com/w/cpp/language/type_alias)
 - replace C style cast with C++ cast operator
 - replace C style string with `std::string`:
   - `strcat(dst, src)` becomes `dst += src`
